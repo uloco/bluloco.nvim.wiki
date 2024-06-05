@@ -1,6 +1,4 @@
-# Home
-
-## Screenshots
+# Screenshots
 
 Screenshots of themed popular plugins
 
