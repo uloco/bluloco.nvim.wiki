@@ -1,18 +1,19 @@
 How to enable `lazygit` with bluloco theme including `delta` and `bat` for the best visual experience.
 
-### Why?
+## Why?
 I am using this setup as my preferred way to handle all things git.
 `delta` is showing a nice diffview which is superior to the default git diff.
 Not only is the diff nice, but it also can highlight the syntax itself in the diff via `bat`.
 
-<add-image>
+<img width="800" alt="Screenshot 2024-06-07 at 01 50 09" src="https://github.com/uloco/bluloco.nvim/assets/8818340/a79e56f0-96e3-4828-a993-4c240fee4368">
+<img width="800" alt="Screenshot 2024-06-07 at 01 49 58" src="https://github.com/uloco/bluloco.nvim/assets/8818340/978e1d70-f528-4cda-ae1d-e9e6a5213441">
 
-## Auto Light Dark Mode
+### Auto Light Dark Mode
 
 Auto light and dark mode detection is displayed in this example.
 Please change the commented sections if you prefer to use a single style only.
 
-### Add themes
+## Add themes
 
 Make sure to install `lazygit`, `delta` and `bat` command line tools.
 Merge `lazygit` and `bat` config from this repositories `extra` folder with your existing config at `~/.config/`.
@@ -34,7 +35,7 @@ The config files should be at these locations after merging:
     config-light.yml
 ```
 
-### Configure `delta`
+## Configure `delta`
 
 Add to your _.gitconfig_
 ```ini
@@ -100,7 +101,7 @@ Add to your _.gitconfig_
   keep-plus-minus-markers = false
 ```
 
-### Configure `toggleterm`
+## Configure `toggleterm`
 
 ```lua
 local lazygit  = Terminal:new({
@@ -125,7 +126,7 @@ cmd("LazygitToggle", function() lazygit:toggle() end, {})
 cmd("LazygitClose", function() lazygit:close() end, {})
 ```
 
-### Configure lazygit with neovim remote
+## Configure lazygit with neovim remote
 
 Here is my lazygit config with opening files via `nvr` (`neovim-remote`). Make sure to install `neovim-remote`, if you want to use it (recommended!)
 If you don't want to use the nvr stuff, omit the `os` property.
